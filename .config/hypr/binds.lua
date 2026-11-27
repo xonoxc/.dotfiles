@@ -138,6 +138,8 @@ M.setup = function()
 
 	hl.unbind("SUPER + mouse_down")
 	hl.unbind("SUPER + mouse_up")
+
+	hl.bind(mainMod .. " + SHIFT + V", hl.dsp.exec_cmd("rofi-bluetooth"), { locked = true })
 end
 
 return M
