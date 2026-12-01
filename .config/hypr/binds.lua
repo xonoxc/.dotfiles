@@ -82,9 +82,7 @@ M.setup = function()
 	hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waytrogen"))
 
 	-- screenshot tooling
-	hl.bind(mainMod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprshot -m window --clipboard-only"))
-	hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
-	hl.bind(mainMod .. " + SHIFT + o", hl.dsp.exec_cmd("hyprshot -m output --clipboard-only"))
+	hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("hyprscreenshot --notify"))
 
 	-- gamma via hyprsunset
 	hl.bind(
