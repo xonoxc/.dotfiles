@@ -5,7 +5,7 @@ local M = {}
 M.terminal = "kitty"
 M.alt_terminal = "alacritty"
 
-M.file_manager = "thunar"
+M.file_manager = "nautilus"
 
 M.browser = "helium-browser --enable-features=UseOzonePlatform --ozone-platform=wayland"
 M.alt_browser = "brave --enable-features=UseOzonePlatform --ozone-platform=wayland"

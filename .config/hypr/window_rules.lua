@@ -156,15 +156,6 @@ M.setup = function()
 		center = true,
 	})
 
-	-- Force GIMP dialogs/popups to float
-	hl.window_rule({
-		name = "gimp-float",
-		match = {
-			class = "^(gimp.*)$",
-		},
-		float = true,
-	})
-
 	hl.window_rule({
 		name = "gimp-splash-center",
 		match = {
@@ -174,13 +165,14 @@ M.setup = function()
 		center = true,
 	})
 
-	-- Keep the main GIMP window tiled, but float all child dialogs
+	-- Keep the main GIMP window tiled, but float known child dialogs
 	hl.window_rule({
 		name = "gimp-dialogs-float",
 		match = {
 			class = "^(gimp.*)$",
-			float = true,
+			title = "^(Export Image.*|Save Image.*|Open Image.*|GIMP Startup|.* — Preferences)$",
 		},
+		float = true,
 		center = true,
 		-- Cap the size of floating dialogs so GTK widgets don't stretch vertically
 		size = { "<850", "<650" },
